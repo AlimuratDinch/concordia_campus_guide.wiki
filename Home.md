@@ -1,5 +1,5 @@
 ## ZenHub
-https://app.zenhub.com/workspaces/minicapconcordiacampusguideapp-6788186311b0170010ed4bd6/board
+https://app.zenhub.com/workspaces/minicapconcordiacampusguideapp-6788186311b0170010ed4bd6?invite=jm47j5nKWcomJ21PTc7o6yBm
 
 ## Data Analytics
 
