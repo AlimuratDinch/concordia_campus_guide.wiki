@@ -9,3 +9,6 @@ Check the documentation of the environment set up
 ### Database Set Up
 Follow this link to set up the database <br>
 https://docs.google.com/document/d/14pyohBh8RsoxygNyyJXUkaWEkXmqJNWrYuFQRXceUlk/edit?usp=drivesdk
+
+### Set Up the Current Location in the Android emulator
+https://docs.google.com/document/d/1PFqj28MRtymIoxlB3C_UQmKkBgDBS5k3QZHpHX09_dY/edit?tab=t.0
