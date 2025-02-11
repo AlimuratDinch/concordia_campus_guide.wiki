@@ -12,3 +12,6 @@ https://docs.google.com/document/d/14pyohBh8RsoxygNyyJXUkaWEkXmqJNWrYuFQRXceUlk/
 
 ### Set Up the Current Location in the Android emulator
 https://docs.google.com/document/d/1PFqj28MRtymIoxlB3C_UQmKkBgDBS5k3QZHpHX09_dY/edit?tab=t.0
+
+### Navigating Zenhub and Epics/User Stories after Refactoring
+https://docs.google.com/document/d/1BkQ56Hmg4h6IZuBmsTBkKbK0OfUmyufs_8EbY-HDc7c/edit?usp=sharing
