@@ -18,3 +18,7 @@ https://docs.google.com/document/d/1BkQ56Hmg4h6IZuBmsTBkKbK0OfUmyufs_8EbY-HDc7c/
 
 ### How to Initialize and Start Working in the Backend
 https://docs.google.com/document/d/1YXw37iYcXx81OBTsPOYKAx03-3XfsM3p_MeYliVWduI/edit?usp=sharing
+
+# Tests
+### Maestro Set Up
+https://docs.google.com/document/d/1U7hsoPAtIiqyWwvi2LHOtS3l_QldXod7uBAaCAJz0YU/edit?tab=t.0
