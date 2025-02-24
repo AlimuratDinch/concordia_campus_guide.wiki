@@ -16,6 +16,8 @@ https://docs.google.com/document/d/1PFqj28MRtymIoxlB3C_UQmKkBgDBS5k3QZHpHX09_dY/
 ### How to Initialize and Start Working in the Backend
 https://docs.google.com/document/d/1YXw37iYcXx81OBTsPOYKAx03-3XfsM3p_MeYliVWduI/edit?usp=sharing
 
+### Google Email Authentification
+https://docs.google.com/document/d/1JqbPCQBbtJ0YXy_kWmL-XfPlHXgWpNNprK6ETKVaF_k/edit?tab=t.0
 <br>
 
 # Docs
