@@ -1,6 +1,6 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application. 
 
-- [US-1: Campus Toggle](#us-1-campus-toggle)
+- [US-2: Campus Toggle](https://github.com/AlimuratDinch/minicap/issues/2)
 - [US-12: Secure Authentication for Login](#us-12-campus-toggle)
 
 ## US-1: Campus Toggle
