@@ -1,9 +1,15 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application. 
 
 - [US-1: Campus Toggle](#us-1-campus-toggle)
+- [US-12: Secure Authentication for Login](#us-12-campus-toggle)
 
 ## US-1: Campus Toggle
 **Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/2)
 
 **Description**: Demonstrates toggling between different campus maps.
 ![UI_Testing](https://github.com/user-attachments/assets/ffd3aacf-219b-491d-ac36-7e763d8eed47)
+
+## US-1: Campus Toggle
+**Acceptance Test**: [US-12](https://github.com/AlimuratDinch/minicap/issues/64)
+
+**Description**: Sign in as an admin.
