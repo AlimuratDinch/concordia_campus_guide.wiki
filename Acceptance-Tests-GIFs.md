@@ -3,7 +3,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-1: Interactive Campus Map](https://github.com/AlimuratDinch/minicap/issues/2)
 - [US-12: Secure Authentication for Login](https://github.com/AlimuratDinch/minicap/issues/64)
 
-## US-1: Campus Toggle
+## US-1: Interactive Campus Map
 **Acceptance Test**: [US-2](https://github.com/AlimuratDinch/minicap/issues/2)
 
 **Description**: Demonstrates toggling between different campus maps.
