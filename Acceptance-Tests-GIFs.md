@@ -1,8 +1,8 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application. 
 
 - [US-1: Interactive Campus Map](#us-1-interactive-campus-map)
-- [US-12: Secure Authentication for Login](##US-12)
-- [US-24: Leaving Feedback for the Application](##US-24)
+- [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
+- [US-24: Leaving Feedback for the Application](#us-24-leaving-feedback-for-the-application)
 
 ## US-1: Interactive Campus Map
 **Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/2)
