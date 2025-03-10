@@ -2,6 +2,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 - [US-1: Interactive Campus Map](https://github.com/AlimuratDinch/minicap/issues/2)
 - [US-12: Secure Authentication for Login](https://github.com/AlimuratDinch/minicap/issues/64)
+- [US-24: Leaving Feedback for the Application]
 
 ## US-1: Interactive Campus Map
 **Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/2)
@@ -14,3 +15,11 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 **Description**: Sign in as an admin.
 ![signupPageTest](https://github.com/user-attachments/assets/70c79bf3-8f3b-4369-8e03-8276f9f8a07b)
+
+## US-24: Leaving Feedback for the Application
+**Acceptance Test**: [US-24](https://github.com/AlimuratDinch/minicap/issues/94)
+
+**Description**: Leave feedback by answering few questions on google forms
+![feedback](https://github.com/user-attachments/assets/9e8c73ae-acde-4891-8298-bf604dc8a0b7)
+
+
