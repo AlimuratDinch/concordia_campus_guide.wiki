@@ -1,6 +1,7 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application. 
 
 - [US-1: Interactive Campus Map](#us-1-interactive-campus-map)
+- [US-2: Switch between SGW and Loyola campuses](#us-2-switch-between-sgw-and-loyola-campuses)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
 - [US-24: Leaving Feedback for the Application](#us-24-leaving-feedback-for-the-application)
 
@@ -9,6 +10,12 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 **Description**: Demonstrates toggling between different campus maps.
 ![UI_Testing](https://github.com/user-attachments/assets/ffd3aacf-219b-491d-ac36-7e763d8eed47)
+
+## US-2: Switch between SGW and Loyola campuses
+**Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/4)
+
+**Description**: User can switch between Layola and SGW maps, with highlighed buildings
+![switch_map](https://github.com/user-attachments/assets/0e9eac2c-dc4b-4329-b89c-c1d0fb7d994b)
 
 ## US-12: Secure Authentication for Login.
 **Acceptance Test**: [US-12](https://github.com/AlimuratDinch/minicap/issues/64)
