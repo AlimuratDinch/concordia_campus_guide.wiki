@@ -12,7 +12,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 ![UI_Testing](https://github.com/user-attachments/assets/ffd3aacf-219b-491d-ac36-7e763d8eed47)
 
 ## US-2: Switch between SGW and Loyola campuses
-**Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/4)
+**Acceptance Test**: [US-2](https://github.com/AlimuratDinch/minicap/issues/4)
 
 **Description**: User can switch between Layola and SGW maps, with highlighed buildings
 ![switch_map](https://github.com/user-attachments/assets/0e9eac2c-dc4b-4329-b89c-c1d0fb7d994b)
