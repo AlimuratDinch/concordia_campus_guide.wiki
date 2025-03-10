@@ -1,6 +1,6 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application. 
 
-- [US-1: Interactive Campus Map](##US-1)
+- [US-1: Interactive Campus Map](#us-1-interactive-campus-map)
 - [US-12: Secure Authentication for Login](##US-12)
 - [US-24: Leaving Feedback for the Application](##US-24)
 
