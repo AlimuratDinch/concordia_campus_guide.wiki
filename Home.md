@@ -17,7 +17,7 @@ https://docs.google.com/document/d/1PFqj28MRtymIoxlB3C_UQmKkBgDBS5k3QZHpHX09_dY/
 https://docs.google.com/document/d/1YXw37iYcXx81OBTsPOYKAx03-3XfsM3p_MeYliVWduI/edit?usp=sharing
 
 ### Google Email Authentification
-https://docs.google.com/document/d/1JqbPCQBbtJ0YXy_kWmL-XfPlHXgWpNNprK6ETKVaF_k/edit?tab=t.0
+https://docs.google.com/document/d/1zHh3c_fPfsNw956Ks3sEw9IcLktKNLq7Sn447nu8gsc/edit?tab=t.0
 
 <br>
 
