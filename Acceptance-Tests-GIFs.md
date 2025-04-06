@@ -18,6 +18,12 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Description**: User can switch between Layola and SGW maps, with highlighed buildings
 ![switch_map](https://github.com/user-attachments/assets/0e9eac2c-dc4b-4329-b89c-c1d0fb7d994b)
 
+## US-10: Connect to user’s calendar.
+**Acceptance Test**: [US-10](https://github.com/AlimuratDinch/minicap/issues/50)
+
+**Description**: See your schedule from Google Calendar
+![CalendarTest](https://github.com/user-attachments/assets/f2c60c41-6eb3-49df-9432-be81d10b5884)
+
 ## US-12: Secure Authentication for Login.
 **Acceptance Test**: [US-12](https://github.com/AlimuratDinch/minicap/issues/64)
 
