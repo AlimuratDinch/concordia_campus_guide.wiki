@@ -31,7 +31,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 ![building-pos](https://github.com/user-attachments/assets/9dd84b8b-c612-48f6-b871-1a94400a4ce0)
 
 ## US-5: Click on buildings to get basic information
-**Acceptance Test**: [US-4](https://github.com/AlimuratDinch/minicap/issues/6)
+**Acceptance Test**: [US-5](https://github.com/AlimuratDinch/minicap/issues/6)
 ![building-info](https://github.com/user-attachments/assets/60fc14ff-0144-4f97-b619-afc8fb698d3f)
 
 ## US-6: Select "Start" & "Destination" on campus plan
