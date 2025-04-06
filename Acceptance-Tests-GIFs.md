@@ -6,6 +6,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-5: Click on buildings to get basic information](#us-5-click-on-buildings-to-get-basic-information)
 - [US-6: Select "Start" & "Destination" on campus plan](#us-6-select-start--destination-on-campus-plan)
 - [US-9: Display directions on campus plan](#us-6-display-directions-on-campus-plan)
+- [US-7: Determine "Start Building" based on user's location]()
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
 - [US-16: Locate Rooms on Indoor Maps](https://github.com/AlimuratDinch/minicap/issues/77)
@@ -36,6 +37,10 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 ## US-6: Select "Start" & "Destination" on campus plan
 **Acceptance Test**: [US-6](https://github.com/AlimuratDinch/minicap/issues/46)
 ![start-destionation](https://github.com/user-attachments/assets/8e9efa3b-8a3c-4e1b-8043-776abfa4cf4a)
+
+## US-7: Determine "Start Building" based on user's location
+**Acceptance Test**: [US-7](https://github.com/AlimuratDinch/minicap/issues/47)
+
 
 ## US-9: Display directions on campus plan
 **Acceptance Test**: [US-9](https://github.com/AlimuratDinch/minicap/issues/49)
