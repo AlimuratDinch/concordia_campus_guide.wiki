@@ -4,6 +4,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-2: Switch between SGW and Loyola campuses](#us-2-switch-between-sgw-and-loyola-campuses)
 - [US-4: Show the building the user is currently in](#us-4-building-info)
 - [US-6: Select "Start" & "Destination" on campus plan](#us-6-select-start--destination-on-campus-plan)
+- [US-9: Display directions on campus plan](#us-6-display-directions-on-campus-plan)
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
 - [US-16: Locate Rooms on Indoor Maps](https://github.com/AlimuratDinch/minicap/issues/77)
@@ -30,6 +31,10 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 ## US-6: Select "Start" & "Destination" on campus plan
 **Acceptance Test**: [US-6](https://github.com/AlimuratDinch/minicap/issues/46)
 ![start-destionation](https://github.com/user-attachments/assets/8e9efa3b-8a3c-4e1b-8043-776abfa4cf4a)
+
+## US-9: Display directions on campus plan
+**Acceptance Test**: [US-9](https://github.com/AlimuratDinch/minicap/issues/49)
+![directions_buildings](https://github.com/user-attachments/assets/aea334b3-52a6-4a0b-8cd4-81f978a24fe1)
 
 ## US-10: Connect to user’s calendar.
 **Acceptance Test**: [US-10](https://github.com/AlimuratDinch/minicap/issues/50)
