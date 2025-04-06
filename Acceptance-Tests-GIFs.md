@@ -3,7 +3,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-1: Interactive Campus Map](#us-1-interactive-campus-map)
 - [US-2: Switch between SGW and Loyola campuses](#us-2-switch-between-sgw-and-loyola-campuses)
 - [US-4: Show the building the user is currently in](#us-4-building-info-on-my-location)
-- [US-5: Click on buildings to get basic information](#us-5-click-buildings-to-get-basic-informatio)
+- [US-5: Click on buildings to get basic information](#us-5-click-buildings-to-get-basic-information)
 - [US-6: Select "Start" & "Destination" on campus plan](#us-6-select-start--destination-on-campus-plan)
 - [US-9: Display directions on campus plan](#us-6-display-directions-on-campus-plan)
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
