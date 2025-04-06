@@ -34,7 +34,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Acceptance Test**: [US-25](https://github.com/AlimuratDinch/minicap/issues/115)
 
 **Description**: A clean and user-friendly homepage that provides quick access to relevant news and important information.
-![feed_news](https://github.com/user-attachments/assets/e8d652e6-4663-4771-b3bb-41be7e474291)
+![feed](https://github.com/user-attachments/assets/3db6b8e6-81bf-484f-8fff-30b28ced5ec3)
 
 
 
