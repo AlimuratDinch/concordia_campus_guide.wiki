@@ -43,6 +43,9 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Acceptance Test**: [US-7](https://github.com/AlimuratDinch/minicap/issues/47)
 ![maestro-record4-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/060e08ec-9939-4b15-8d5f-17d858cb76fb)
 
+## US-8: Call Google Directions service + Concordia shuttle
+**Acceptance Test**: [US-8](https://github.com/AlimuratDinch/minicap/issues/48)
+
 ## US-9: Display directions on campus plan
 **Acceptance Test**: [US-9](https://github.com/AlimuratDinch/minicap/issues/49)
 ![directions_buildings](https://github.com/user-attachments/assets/aea334b3-52a6-4a0b-8cd4-81f978a24fe1)
