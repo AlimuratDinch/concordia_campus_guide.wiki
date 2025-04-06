@@ -4,6 +4,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-2: Switch between SGW and Loyola campuses](#us-2-switch-between-sgw-and-loyola-campuses)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
 - [US-24: Leaving Feedback for the Application](#us-24-leaving-feedback-for-the-application)
+- [US-25: Home Page](#us-24-home-page)
 
 ## US-1: Interactive Campus Map
 **Acceptance Test**: [US-1](https://github.com/AlimuratDinch/minicap/issues/2)
@@ -29,4 +30,9 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Description**: Leave feedback by answering few questions on google forms
 ![feedback](https://github.com/user-attachments/assets/9e8c73ae-acde-4891-8298-bf604dc8a0b7)
 
+## US-25: Home Page
+**Acceptance Test**: [US-25]https://github.com/AlimuratDinch/minicap/issues/115
+
+**Description**: A clean and user-friendly homepage that provides quick access to relevant news and important information.
+![feed_news](https://github.com/user-attachments/assets/6b0a0f52-c699-4968-8201-78a662d264a9)
 
