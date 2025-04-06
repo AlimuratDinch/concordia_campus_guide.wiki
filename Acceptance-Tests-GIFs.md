@@ -22,7 +22,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Acceptance Test**: [US-12](https://github.com/AlimuratDinch/minicap/issues/64)
 
 **Description**: Sign in as an admin.
-![signupPageTest](https://github.com/user-attachments/assets/70c79bf3-8f3b-4369-8e03-8276f9f8a07b)
+![signupPageTest](https://github.com/user-attachments/assets/ad331044-c55f-4463-924c-0c3f838caaa6)
 
 ## US-24: Leaving Feedback for the Application
 **Acceptance Test**: [US-24](https://github.com/AlimuratDinch/minicap/issues/94)
