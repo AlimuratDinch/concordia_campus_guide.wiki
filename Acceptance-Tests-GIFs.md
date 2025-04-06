@@ -6,7 +6,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-5: Click on buildings to get basic information](#us-5-click-on-buildings-to-get-basic-information)
 - [US-6: Select "Start" & "Destination" on campus plan](#us-6-select-start--destination-on-campus-plan)
 - [US-7: Determine "Start Building" based on user's location](#us-7-determine-start-building-based-on-users-location)
-- [US-8: Call Google Directions service + Concordia shuttle](https://github.com/AlimuratDinch/minicap/issues/48)
+- [US-8: Call Google Directions service + Concordia shuttle](#us-8-call-google-directions-service--concordia-shuttle)
 - [US-9: Display directions on campus plan](#us-6-display-directions-on-campus-plan)
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
