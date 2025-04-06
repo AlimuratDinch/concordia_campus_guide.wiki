@@ -4,6 +4,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-2: Switch between SGW and Loyola campuses](#us-2-switch-between-sgw-and-loyola-campuses)
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
+- [US-16: Locate Rooms on Indoor Maps](https://github.com/AlimuratDinch/minicap/issues/77)
 - [US-24: Leaving Feedback for the Application](#us-24-leaving-feedback-for-the-application)
 - [US-25: Home Page](#us-24-home-page)
 
@@ -30,6 +31,12 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 **Description**: Sign in as an admin.
 ![signupPageTest](https://github.com/user-attachments/assets/ad331044-c55f-4463-924c-0c3f838caaa6)
+
+## US-16: Locate Rooms on Indoor Maps
+**Acceptance Test**: [US-16](https://github.com/AlimuratDinch/minicap/issues/77)
+
+**Description**: Locate indoor rooms, find shortest path (classrooms/POI/different floors) and access accessibility-friendly routes
+![indoorRoomTest](https://github.com/user-attachments/assets/8335b309-296a-41e5-bb1e-d0e7b793257f)
 
 ## US-24: Leaving Feedback for the Application
 **Acceptance Test**: [US-24](https://github.com/AlimuratDinch/minicap/issues/94)
