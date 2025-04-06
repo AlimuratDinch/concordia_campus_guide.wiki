@@ -5,6 +5,7 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 - [US-10: Connect to user’s calendar](https://github.com/AlimuratDinch/minicap/issues/50)
 - [US-12: Secure Authentication for Login](#us-12-secure-authentication-for-login)
 - [US-16: Locate Rooms on Indoor Maps](https://github.com/AlimuratDinch/minicap/issues/77)
+- [US-19: Highlight Indoor Points of Interest](https://github.com/AlimuratDinch/minicap/issues/80)
 - [US-24: Leaving Feedback for the Application](#us-24-leaving-feedback-for-the-application)
 - [US-25: Home Page](#us-24-home-page)
 
@@ -26,10 +27,10 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 **Description**: See your schedule from Google Calendar
 ![CalendarTest](https://github.com/user-attachments/assets/f2c60c41-6eb3-49df-9432-be81d10b5884)
 
-## US-12: Secure Authentication for Login.
+## US-12: Secure Authentication for Login.  
 **Acceptance Test**: [US-12](https://github.com/AlimuratDinch/minicap/issues/64)
 
-**Description**: Sign in as an admin.
+**Description**: Sign in as an admin.  
 ![signupPageTest](https://github.com/user-attachments/assets/ad331044-c55f-4463-924c-0c3f838caaa6)
 
 ## US-16: Locate Rooms on Indoor Maps
@@ -37,6 +38,13 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 **Description**: Locate indoor rooms, find shortest path (classrooms/POI/different floors) and access accessibility-friendly routes
 ![indoorRoomTest](https://github.com/user-attachments/assets/8335b309-296a-41e5-bb1e-d0e7b793257f)
+
+## US-19: Highlight Indoor Points of Interest
+**Acceptance Test**: [US-19](https://github.com/AlimuratDinch/minicap/issues/80)
+
+**Description**: Locate indoor POI (washrooms, water fountains, stairs, elevators)
+![indoorPOI](https://github.com/user-attachments/assets/a45a56ac-ab5f-4289-a1d0-9699d6977c53)
+
 
 ## US-24: Leaving Feedback for the Application
 **Acceptance Test**: [US-24](https://github.com/AlimuratDinch/minicap/issues/94)
